@@ -1,0 +1,4 @@
+{
+  "ambient": { "sounds": [ { "name": "revenge:ambient", "stream": true } ] },
+  "click":   { "sounds": [ "revenge:click" ] }
+}

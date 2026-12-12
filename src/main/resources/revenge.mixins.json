@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.revenge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BossBarHudAccessor",
+    "CameraAccessor",
+    "OverlayTextureAccessor",
+    "EntityRendererMixin",
+    "LivingEntityRendererMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "revenge",
+  "version": "0.1.0",
+  "name": "RevengeClient",
+  "description": "RevengeClient: customizable HUD, themes, visuals and utilities.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.revenge.RevengeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "revenge.mixins.json"
+  ]
+}
